@@ -212,7 +212,7 @@
  submod_forsight_effect_buffed_tt:0 "§YThere is a 30% chance to gain an additional development when developing any province.§!"
  desc_submod_forsight_effect_buffed:0 "§YThere is a 30% chance to gain an additional development when developing any province.§!"
  
-
+ submod_enchanting_envoy_tt:0 "Reduces aggressive expansion by §G10§! with every known country."
  #----------------------DECISIONS----------------------
  disable_colonials_title:0 "§RDisables§! the spawn of colonial nations"
  disable_colonials_desc:0 "Now §RYOU CAN HAVE§! colonial nations."

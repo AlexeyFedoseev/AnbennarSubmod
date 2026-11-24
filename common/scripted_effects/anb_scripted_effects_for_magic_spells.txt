@@ -1627,6 +1627,14 @@ enchantment_0_enchanting_envoy_effect = { # Enchanting Envoy
 			}
 		}
 	}
+	every_known_country = { #BomjsBagetom Anbennar Submod
+		add_aggressive_expansion = {
+			who = ROOT
+			value = -10
+			apply_calc = no
+		}
+	}
+	custom_tooltip = submod_enchanting_envoy_tt	#BomjsBagetom Anbennar Submod
 }
 enchantment_1_heartstring_effect = { # Heartstring
 	if = {
