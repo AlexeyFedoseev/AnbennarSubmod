@@ -3026,7 +3026,7 @@ age_of_absolutism = {
 		obj_age3_1_universities = {
 			NOT = {
 				any_owned_province = {
-					is_core = root
+					is_core = prev
 					NOT = {
 						has_building = university
 					}
